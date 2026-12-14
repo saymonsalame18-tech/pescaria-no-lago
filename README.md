@@ -57,7 +57,8 @@ por trás da interface e letras manuscritas.
 - **Controle Xbox ou PlayStation**, com ícones certos para cada um.
 - **Acessibilidade**: filtro para daltonismo, clarões e tremores reduzidos,
   texto grande, modo "alternar" no lugar de segurar botão, zona morta e sensibilidade.
-- **Aviso de atualização**: quando sai versão nova, o próprio jogo avisa na tela inicial.
+- **Aviso de atualização**: quando sai versão nova, o próprio jogo avisa (até durante a pescaria)
+  e mostra o botão **Baixar versão** na tela inicial.
 
 ## 📸 Imagens
 
