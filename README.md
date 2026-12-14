@@ -6,7 +6,7 @@
 
 <p align="center">
   Jogo de pescaria em primeira pessoa, com visual desenhado à mão,<br>
-  feito para jogar na TV box com controle, no celular e no PC.
+  feito para jogar na TV box com controle, no celular e no PC (Windows e Linux).
 </p>
 
 <p align="center">
@@ -67,12 +67,17 @@ por trás da interface e letras manuscritas.
 |---|---|
 | **TV box** (Android TV, 32-bit, versão leve) | `Pescaria-no-Lago-TV.apk` |
 | **Celular** (Android 7 ou mais novo) | `Pescaria-no-Lago.apk` |
+| **PC Windows** (10 ou 11, 64-bit) | `Pescaria-no-Lago-Windows.exe` |
 | **PC Linux** | `Pescaria-no-Lago-x86_64.AppImage` |
 
 1. Baixe o arquivo certo na [pasta do jogo](https://drive.google.com/drive/folders/1ZUtqQBPBlC8AG-LnL7iceDnhXVCjIFmy)
    ou na página de [Releases](../../releases).
 2. No Android, abra o APK e permita "instalar apps de fontes desconhecidas" se pedir.
 3. Se já tiver o jogo, vai aparecer **Atualizar**: seu progresso continua.
+4. **No Windows**, é só abrir o `.exe` (não precisa instalar). Se aparecer
+   "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**.
+   Esse aviso aparece em todo jogo independente que não é vendido em loja.
+5. **No Linux**, dê permissão de execução ao AppImage (botão direito → Propriedades) e abra.
 
 > **TV box com controle que não responde?** Em algumas TV boxes, o serviço de
 > acessibilidade da tela inicial "come" os botões do controle. Desligar esse
