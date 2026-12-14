@@ -1,1 +1,110 @@
-# pescaria-no-lago
+<p align="center">
+  <img src="imagens/capa.png" width="256" alt="Pescaria no Lago">
+</p>
+
+<h1 align="center">Pescaria no Lago</h1>
+
+<p align="center">
+  Jogo de pescaria em primeira pessoa, com visual desenhado à mão,<br>
+  feito para jogar na TV box com controle, no celular e no PC.
+</p>
+
+<p align="center">
+  <a href="https://drive.google.com/drive/folders/1ZUtqQBPBlC8AG-LnL7iceDnhXVCjIFmy"><b>⬇️ Baixar o jogo</b></a>
+  ·
+  <a href="../../releases">📦 Todas as versões</a>
+</p>
+
+---
+
+![Menu do jogo](imagens/menu.jpg)
+
+## 🎣 O que é
+
+Você está sentado num píer de madeira, com a vara na mão, num lago que muda de
+dia para noite. Mire, arremesse, espere a boia afundar e brigue com o peixe até
+tirá-lo da água. Cada espécie nova entra na sua coleção e rende moedas para
+comprar varas melhores.
+
+Tudo tem cara de caderno de desenho: contorno de tinta, tons em blocos, papel
+por trás da interface e letras manuscritas.
+
+## ✨ O que tem no jogo
+
+- **68 espécies** de peixes brasileiros (e alguns lendários fantásticos), em 5 raridades:
+  comum, incomum, raro, épico e lendário.
+- **Dia e noite**: alguns peixes só aparecem de dia, outros só à noite.
+- **Onde você pesca importa**: arremesso perto dá peixe pequeno, longe dá peixe grande;
+  perto dos juncos aparecem traíras e tucunarés, em água aberta dourados e pirarucus.
+- **Peixes espertos**: eles avisam e então correm, mergulham ou saltam fora d'água.
+  Segure A para recolher, solte na hora certa e empurre o analógico contra o peixe.
+- **Comemoração por raridade**: quanto mais raro o peixe, maior a festa
+  (confete, raios, holofote e fanfarra no lendário).
+- **4 varas** com visual próprio: bambu, fibra, carbono e lendária.
+- **Coleção** com páginas, silhuetas das espécies que faltam e recordes de peso.
+- **Tutorial guiado** passo a passo para quem nunca jogou.
+- **Sons reais** de lago, pássaros de dia e grilos à noite.
+- **Controle Xbox ou PlayStation**, com ícones certos para cada um.
+- **Acessibilidade**: filtro para daltonismo, clarões e tremores reduzidos,
+  texto grande, modo "alternar" no lugar de segurar botão, zona morta e sensibilidade.
+- **Aviso de atualização**: quando sai versão nova, o próprio jogo avisa na tela inicial.
+
+## 📸 Imagens
+
+| Mirando ao entardecer | O peixe correu! |
+|---|---|
+| ![Mirando](imagens/mirar.jpg) | ![Briga](imagens/briga.jpg) |
+
+| Pegou um lendário | Coleção |
+|---|---|
+| ![Lendário](imagens/lendario.jpg) | ![Coleção](imagens/colecao.jpg) |
+
+![Loja de varas](imagens/loja.jpg)
+
+## 📥 Como instalar
+
+| Onde | Arquivo |
+|---|---|
+| **TV box** (Android TV, 32-bit, versão leve) | `Pescaria-no-Lago-TV.apk` |
+| **Celular** (Android 7 ou mais novo) | `Pescaria-no-Lago.apk` |
+| **PC Linux** | `Pescaria-no-Lago-x86_64.AppImage` |
+
+1. Baixe o arquivo certo na [pasta do jogo](https://drive.google.com/drive/folders/1ZUtqQBPBlC8AG-LnL7iceDnhXVCjIFmy)
+   ou na página de [Releases](../../releases).
+2. No Android, abra o APK e permita "instalar apps de fontes desconhecidas" se pedir.
+3. Se já tiver o jogo, vai aparecer **Atualizar**: seu progresso continua.
+
+> **TV box com controle que não responde?** Em algumas TV boxes, o serviço de
+> acessibilidade da tela inicial "come" os botões do controle. Desligar esse
+> serviço em *Configurações → Acessibilidade* resolve.
+
+## 🎮 Controles
+
+| Ação | Controle | Teclado |
+|---|---|---|
+| Mirar | Analógico esquerdo / D-pad | ← → |
+| Arremessar | Segurar e soltar **A** | Espaço |
+| Fisgar | **A** quando aparecer "!" | Espaço |
+| Recolher | Segurar **A** ou **RT** | Espaço |
+| Puxar contra o peixe | Analógico para o lado da seta | ← → |
+| Loja / Coleção | **X** / **Y** | L / C |
+| Pausa e configurações | **START** | P |
+| Tela cheia (PC) | — | F11 |
+
+## 🛠️ Feito com
+
+- [Godot Engine](https://godotengine.org) 4.7 (licença MIT)
+- Desenvolvido com o [Claude](https://claude.ai), da Anthropic
+
+## 🙏 Créditos
+
+- **Modelos 3D dos peixes** — Poly by Google (CC-BY 3.0) e Kenney (CC0), via [poly.pizza](https://poly.pizza)
+- **Texturas** — [ambientCG](https://ambientcg.com) (CC0)
+- **Fontes** — Caveat Brush (Pablo Impallari) e Patrick Hand (Patrick Wagesreiter), SIL Open Font License 1.1
+- **Sons** — [OpenGameArt.org](https://opengameart.org) (CC0): RandomMind, Thimras, Wolfgang_,
+  rubberduck, You're Perfect Studio, StarNinjas, Luckius, Spring Spring.
+  Alguns efeitos foram criados para o jogo com o ffmpeg.
+
+---
+
+<sub>O arquivo <code>versao.json</code> deste repositório é lido pelo jogo para avisar quando há versão nova.</sub>
