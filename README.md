@@ -31,8 +31,18 @@ por trás da interface e letras manuscritas.
 
 ## ✨ O que tem no jogo
 
-- **68 espécies** de peixes brasileiros (e alguns lendários fantásticos), em 5 raridades:
-  comum, incomum, raro, épico e lendário.
+- **85 espécies** de peixes brasileiros, de água doce e do mar (e alguns lendários fantásticos),
+  em 5 raridades: comum, incomum, raro, épico e lendário.
+- **5 lugares para pescar**: Lago, Rio (com correnteza), Pântano, Serra Gelada e Praia,
+  cada um com seus peixes. E um **barco** para pescar longe do píer.
+- **Estações do ano e clima**: primavera, verão, outono e inverno mudam a paisagem;
+  chuva, neblina e tempestade (com relâmpagos) mudam os peixes.
+- **Eventos especiais**: lua cheia, cardume dourado e revoada de pássaros.
+- **Iscas**: minhoca, milho, camarão, isca artificial e isca brilhante, cada uma atrai peixes diferentes.
+- **Missões do dia** e **20 conquistas** para desbloquear.
+- **Aquário 3D** com os seus peixes nadando e enfeites para comprar.
+- **Um gato** que mora no píer: dê um peixe para ele e ganhe sorte extra.
+- **Cartão de recorde** para mostrar o seu maior peixe aos amigos.
 - **Dia e noite**: alguns peixes só aparecem de dia, outros só à noite.
 - **Onde você pesca importa**: arremesso perto dá peixe pequeno, longe dá peixe grande;
   perto dos juncos aparecem traíras e tucunarés, em água aberta dourados e pirarucus.
@@ -59,7 +69,19 @@ por trás da interface e letras manuscritas.
 |---|---|
 | ![Lendário](imagens/lendario.jpg) | ![Coleção](imagens/colecao.jpg) |
 
-![Loja de varas](imagens/loja.jpg)
+| Mapa de viagem | Aquário |
+|---|---|
+| ![Mapa](imagens/mapa.jpg) | ![Aquário](imagens/aquario.jpg) |
+
+| Missões do dia | O gato do píer |
+|---|---|
+| ![Diário](imagens/diario.jpg) | ![Gato](imagens/gato.jpg) |
+
+**Os 5 lugares, com estações e clima:**
+
+![Lugares](imagens/lugares.jpg)
+
+![Loja](imagens/loja.jpg)
 
 ## 📥 Como instalar
 
