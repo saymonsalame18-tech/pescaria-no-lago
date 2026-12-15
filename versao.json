@@ -1,9 +1,5 @@
 {
-  "versao": "2.8",
-  "notas": "6 idiomas: português, inglês, espanhol, francês, alemão e italiano",
-  "tv": "https://drive.usercontent.google.com/download?id=1nUKsYkqdUMJCk2dw5r-ylCPmjNvLd1rz&export=download&confirm=t",
-  "celular": "https://drive.usercontent.google.com/download?id=103AthAeg6GysAns8DSpEekM1_xF8bYA_&export=download&confirm=t",
-  "pagina": "https://drive.google.com/drive/folders/1ZUtqQBPBlC8AG-LnL7iceDnhXVCjIFmy",
-  "windows": "https://drive.usercontent.google.com/download?id=1w-9wP_OBypaExfilrD9CbqaPR-kWMEE8&export=download&confirm=t",
-  "linux": "https://drive.usercontent.google.com/download?id=1s6EGlOR7_tomMsdgpcWjtHq7Ly1QPG7R&export=download&confirm=t"
+  "versao": "2.9",
+  "notas": "Demo grátis: pesque 15 peixes no Lago. Jogo completo por R$ 14,99.",
+  "pagina": "https://github.com/saymonsalame18-tech/pescaria-no-lago"
 }

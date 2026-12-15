@@ -10,14 +10,22 @@
 </p>
 
 <p align="center">
-  <a href="https://drive.google.com/drive/folders/1ZUtqQBPBlC8AG-LnL7iceDnhXVCjIFmy"><b>⬇️ Baixar o jogo</b></a>
+  <a href="../../releases/latest"><b>⬇️ Baixar a demo grátis</b></a>
   ·
-  <a href="../../releases">📦 Todas as versões</a>
+  <b>🛒 Jogo completo: R$ 14,99 (link de compra em breve)</b>
 </p>
 
 ---
 
 ![Menu do jogo](imagens/menu.jpg)
+
+## 🎁 Demo grátis e jogo completo
+
+- **Demo (grátis):** pesque 15 peixes no Lago para ver se vale a pena.
+- **Jogo completo (R$ 14,99, pagamento único, sem anúncios):** os 5 lugares, o barco,
+  as 85 espécies com os lendários, todas as varas e iscas, missões e conquistas.
+  Seus peixes e moedas da demo continuam no jogo completo.
+- Por enquanto à venda só no Brasil.
 
 ## 🎣 O que é
 
@@ -88,15 +96,15 @@ por trás da interface e letras manuscritas.
 
 | Onde | Arquivo |
 |---|---|
-| **TV box** (Android TV, 32-bit, versão leve) | `Pescaria-no-Lago-TV.apk` |
-| **Celular** (Android 7 ou mais novo) | `Pescaria-no-Lago.apk` |
-| **PC Windows** (10 ou 11, 64-bit) | `Pescaria-no-Lago-Windows.exe` |
-| **PC Linux** | `Pescaria-no-Lago-x86_64.AppImage` |
+| **TV box** (Android TV, 32-bit, versão leve) | `Pescaria-no-Lago-Demo-TV.apk` |
+| **Celular** (Android 7 ou mais novo) | `Pescaria-no-Lago-Demo.apk` |
+| **PC Windows** (10 ou 11, 64-bit) | `Pescaria-no-Lago-Demo-Windows.exe` |
+| **PC Linux** | `Pescaria-no-Lago-Demo-x86_64.AppImage` |
 
-1. Baixe o arquivo certo na [pasta do jogo](https://drive.google.com/drive/folders/1ZUtqQBPBlC8AG-LnL7iceDnhXVCjIFmy)
-   ou na página de [Releases](../../releases).
+1. Baixe a demo na página da [versão mais nova](../../releases/latest).
 2. No Android, abra o APK e permita "instalar apps de fontes desconhecidas" se pedir.
-3. Se já tiver o jogo, vai aparecer **Atualizar**: seu progresso continua.
+3. Quem compra o jogo completo recebe os arquivos por e-mail. No Android é só instalar
+   por cima da demo: aparece **Atualizar** e o progresso continua.
 4. **No Windows**, é só abrir o `.exe` (não precisa instalar). Se aparecer
    "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**.
    Esse aviso aparece em todo jogo independente que não é vendido em loja.
