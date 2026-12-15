@@ -12,7 +12,7 @@
 <p align="center">
   <a href="../../releases/latest"><b>⬇️ Baixar a demo grátis</b></a>
   ·
-  <b>🛒 Jogo completo: R$ 14,99 (link de compra em breve)</b>
+  <a href="https://pay.lowify.com.br/checkout?product_id=oA4lHi"><b>🛒 Comprar o jogo completo: R$ 14,99</b></a>
 </p>
 
 ---
@@ -22,10 +22,10 @@
 ## 🎁 Demo grátis e jogo completo
 
 - **Demo (grátis):** pesque 15 peixes no Lago para ver se vale a pena.
-- **Jogo completo (R$ 14,99, pagamento único, sem anúncios):** os 5 lugares, o barco,
+- **[Jogo completo (R$ 14,99, pagamento único, sem anúncios)](https://pay.lowify.com.br/checkout?product_id=oA4lHi):** os 5 lugares, o barco,
   as 85 espécies com os lendários, todas as varas e iscas, missões e conquistas.
   Seus peixes e moedas da demo continuam no jogo completo.
-- Por enquanto à venda só no Brasil.
+- Entrega por e-mail logo depois do pagamento. Por enquanto à venda só no Brasil.
 
 ## 🎣 O que é
 
