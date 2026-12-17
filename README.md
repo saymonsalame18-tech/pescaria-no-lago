@@ -13,6 +13,8 @@
   <a href="../../releases/latest"><b>⬇️ Baixar a demo grátis</b></a>
   ·
   <a href="https://pay.lowify.com.br/checkout?product_id=oA4lHi"><b>🛒 Comprar o jogo completo: R$ 14,99</b></a>
+  ·
+  <a href="https://azurepawl.itch.io/pescaria-no-lago"><b>🌎 Buy on itch.io: US$ 2.99 (Windows / Android)</b></a>
 </p>
 
 ---
@@ -25,7 +27,8 @@
 - **[Jogo completo (R$ 14,99, pagamento único, sem anúncios)](https://pay.lowify.com.br/checkout?product_id=oA4lHi):** os 5 lugares, o barco,
   as 85 espécies com os lendários, todas as varas e iscas, missões e conquistas.
   Seus peixes e moedas da demo continuam no jogo completo.
-- Entrega por e-mail logo depois do pagamento. Por enquanto à venda só no Brasil.
+- No Brasil, pela Lowify (R$ 14,99), com entrega por e-mail logo depois do pagamento.
+- Fora do Brasil, pela [itch.io](https://azurepawl.itch.io/pescaria-no-lago) (US$ 2.99), com download na hora para Windows e Android.
 
 ## 🎣 O que é
 
